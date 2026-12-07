@@ -1,1 +1,1 @@
-{"rules":[],"logs":[],"events":[],"last":"","groups":[],"freezes":[],"ct":{"chains":[],"run":null},"plans":[]}
+{"rules":[{"name":"GetoffMyD！","kind":"被动","trigger":"上床","action":"不允许在床上使用手机","violation":"暂无","parent":"","id":"82c4a44b-a3ba-400c-b255-6f8c6bfeee29","on":true,"checks":{"2026-12-07":"满足"},"since":"2026-12-07"}],"logs":[],"events":[{"type":"点亮","text":"GetoffMyD！","at":"2026-12-07T05:33:53.985Z"}],"last":"2026-12-07","groups":[],"freezes":[],"ct":{"chains":[],"run":null},"plans":[]}
